@@ -1,0 +1,30 @@
+﻿{
+  "version": 1,
+  "default_skill": "general.md",
+  "templates": {
+    "前端工程师": {
+      "primary": "frontend.md",
+      "secondary": ["architecture.md", "testing.md"]
+    },
+    "后端工程师": {
+      "primary": "backend.md",
+      "secondary": ["architecture.md", "testing.md"]
+    },
+    "产品经理": {
+      "primary": "product_manager.md",
+      "secondary": ["architecture.md"]
+    },
+    "测试工程师": {
+      "primary": "testing.md",
+      "secondary": ["backend.md"]
+    },
+    "架构师": {
+      "primary": "architecture.md",
+      "secondary": ["backend.md", "frontend.md"]
+    },
+    "演讲者": {
+      "primary": "speaker.md",
+      "secondary": ["product_manager.md"]
+    }
+  }
+}

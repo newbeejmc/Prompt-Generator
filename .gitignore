@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.prompter_config.json
+.prompter_cache.json
